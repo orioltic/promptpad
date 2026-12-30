@@ -1,16 +1,28 @@
-# React + Vite
+# PromptPad
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Cuaderno personal de prompts en el navegador. Guarda, busca, filtra por
+categorías y copia tus prompts, con importación y exportación en CSV.
 
-Currently, two official plugins are available:
+**Usarla:** https://orioltic.github.io/promptpad/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Privacidad
 
-## React Compiler
+Todo se guarda en el `localStorage` de tu navegador. PromptPad no envía
+tus prompts a ningún servidor: no hay cuentas ni seguimiento. Si borras
+los datos del navegador, se borra también tu colección, así que exporta
+un CSV de vez en cuando como copia de seguridad.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Desarrollo
 
-## Expanding the ESLint configuration
+```bash
+npm install
+npm run dev     # desarrollo
+npm run build   # compilación
+npm run deploy  # publicación en GitHub Pages
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Hecha con React y Vite. Aplicación estática, sin dependencias de servidor.
+
+## Licencia
+
+Este trabajo está bajo una licencia [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es).
